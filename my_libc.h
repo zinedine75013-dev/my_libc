@@ -22,4 +22,5 @@ void    *my_memchr(const void *, int, size_t);
 char	*my_strdup(const char *);
 char	*my_strtok(char *, const char *);
 size_t my_strlcpy(char *, const char *, size_t);
+size_t my_strlcat(char *, const char *, size_t);
 #endif
