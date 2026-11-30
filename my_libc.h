@@ -21,4 +21,5 @@ int      my_memcmp(const void *, const void *, size_t);
 void    *my_memchr(const void *, int, size_t);
 char	*my_strdup(const char *);
 char	*my_strtok(char *, const char *);
+size_t my_strlcpy(char *, const char *, size_t);
 #endif
