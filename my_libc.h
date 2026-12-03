@@ -28,4 +28,5 @@ void *my_reallocarray(void *, size_t, size_t);
 int my_isalpha(int);
 int my_isdigit(int);
 int my_isalnum(int);
+int my_isspace(int);
 #endif
