@@ -27,4 +27,5 @@ void my_explicit_bzero(void *, size_t);
 void *my_reallocarray(void *, size_t, size_t);
 int my_isalpha(int);
 int my_isdigit(int);
+int my_isalnum(int);
 #endif
