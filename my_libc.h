@@ -29,4 +29,5 @@ int my_isalpha(int);
 int my_isdigit(int);
 int my_isalnum(int);
 int my_isspace(int);
+int my_isprint(int);
 #endif
