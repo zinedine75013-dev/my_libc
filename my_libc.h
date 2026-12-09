@@ -32,4 +32,5 @@ int my_isspace(int);
 int my_isprint(int);
 int my_toupper(int);
 int my_tolower(int);
+size_t my_strnlen(const char *, size_t);
 #endif
