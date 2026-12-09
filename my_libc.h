@@ -34,4 +34,5 @@ int my_toupper(int);
 int my_tolower(int);
 size_t my_strnlen(const char *, size_t);
 int my_atoi(const char *);
+long my_strtol(const char *, char **, int);
 #endif
