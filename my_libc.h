@@ -30,4 +30,5 @@ int my_isdigit(int);
 int my_isalnum(int);
 int my_isspace(int);
 int my_isprint(int);
+int my_toupper(int);
 #endif
